@@ -10,7 +10,7 @@
 endobj
 4 0 obj
 <<
-/Length 8940
+/Length 8990
 >>
 stream
 0.5670000000000001 w
@@ -183,17 +183,17 @@ BT
 0.235 0.298 0.4 rg
 31.1811023622047259 269.6770866141732768 Td
 (- « Proposer l'emploi du temps » calcule le plan pour toutes les sorties ensemble. Seuls les enseignants concernés \(ceux dont des) Tj
-T* (classes partent\) sont sollicités, dans la limite de leurs heures libérées : d'abord à l'heure même où ils sont libérés \(professeurs) Tj
-T* (habituels de la classe en premier\), puis sur un autre créneau de la même demi-journée, au prorata. Un enseignant non concerné ne) Tj
-T* (reçoit jamais d'heure d'office.) Tj
+T* (classes partent\) sont sollicités, dans la limite de leurs heures libérées : seulement à l'heure même où ils sont libérés \(professeurs) Tj
+T* (habituels de la classe en premier\), jamais sur une heure où ils n'avaient pas cours. Un enseignant non concerné ne reçoit jamais) Tj
+T* (d'heure d'office.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
 31.1811023622047259 221.5561417322834359 Td
-(- Les heures libérées restantes d'un enseignant se placent avec « Attribuer » dans la répartition, ou d'un clic sur son heure libérée) Tj
-T* (dans sa grille.) Tj
+(- « Attribuer » dans la répartition, ou un clic sur une heure libérée dans la grille, confie à un enseignant un cours sans professeur à) Tj
+T* (l'une de ses heures libérées.) Tj
 ET
 BT
 /F1 9 Tf
@@ -227,13 +227,14 @@ BT
 0.235 0.298 0.4 rg
 31.1811023622047259 92.7498425196849894 Td
 (- Chaque remplacement se modifie dans la liste ou d'un clic dans la grille. Les contrôles suivent aussitôt : enseignant qui a cours ou) Tj
-T* (affecté deux fois, salle occupée, retour exprès, heure en plus, étude saturée, deux études dans la demi-journée.) Tj
+T* (affecté deux fois, heure prise hors des heures libérées, salle occupée, retour exprès, heure en plus, étude saturée, deux études dans) Tj
+T* (la demi-journée.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 65.8547244094487496 Td
+31.1811023622047259 55.2418110236219491 Td
 (- Diffusion : plan de remplacement \(PDF\), emplois du temps modifiés au format d'EDT pour chaque enseignant, classe et salle) Tj
 T* (concernés \(PDF\), classeur Excel.) Tj
 ET
@@ -738,7 +739,7 @@ endobj
 endobj
 10 0 obj
 <<
-/Length 6899
+/Length 6962
 >>
 stream
 0.5670000000000001 w
@@ -848,13 +849,14 @@ BT
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
 31.1811023622047259 431.4673228346456426 Td
-(- Un collègue sans cours sur la demi-journée n'est proposé qu'en dernier, avec la mention « retour exprès ».) Tj
+(- Un enseignant n'est proposé que sur une heure dont la sortie le libère ; un collègue choisi à la main sur une heure où il n'avait pas) Tj
+T* (cours est signalé en orange.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 415.1851181102362034 Td
+31.1811023622047259 404.5722047244094597 Td
 (- Pendant une sortie, aucune heure n'est imposée à un enseignant non concerné ou au-delà de ses heures libérées ; les responsables) Tj
 T* (de niveau et les intervenants extérieurs \(postes « X » basket, natation, triathlon\) ne sont jamais sollicités ; un enseignant présent) Tj
 T* (seulement certains jours \(X TECHNO, le mardi\) n'est sollicité que ces jours-là.) Tj
@@ -863,14 +865,14 @@ BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 371.1574015748030888 Td
+31.1811023622047259 360.5444881889763451 Td
 (Limites) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 354.9999212598424947 Td
+31.1811023622047259 344.387007874015751 Td
 (- Licence accordée au COLLÈGE AMIRAL : ce logiciel est réservé à l'usage de l'établissement et vérifie la licence à chaque ouverture) Tj
 T* (\(connexion à internet nécessaire\).) Tj
 ET
@@ -878,21 +880,21 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 328.1048031496062549 Td
+31.1811023622047259 317.4918897637795681 Td
 (- Les absences, réunions ou sorties qui ne figurent pas dans EDT ne sont pas connues : vérifiez avant de diffuser.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 311.8225984251968157 Td
+31.1811023622047259 301.2096850393700151 Td
 (- Toute proposition reste à valider avec les collègues et la direction, puis à reporter dans le logiciel de vie scolaire.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 295.5403937007873765 Td
+31.1811023622047259 284.9274803149605759 Td
 (- Les modules de lecture des PDF d'EDT \(PDF.js\), de création des PDF \(jsPDF\) et des fichiers Excel \(SheetJS\) sont intégrés au fichier) Tj
 T* (: ils fonctionnent sans connexion. Ce sont des logiciels libres \(licences Apache 2.0 et MIT\).) Tj
 ET
@@ -1082,7 +1084,7 @@ endobj
 25 0 obj
 <<
 /Producer (jsPDF 2.5.1)
-/CreationDate (D:20261202150735+01'00')
+/CreationDate (D:20261202154118+01'00')
 >>
 endobj
 26 0 obj
@@ -1096,39 +1098,39 @@ endobj
 xref
 0 27
 0000000000 65535 f 
-0000034778 00000 n 
-0000036618 00000 n 
+0000034891 00000 n 
+0000036731 00000 n 
 0000000015 00000 n 
 0000000152 00000 n 
-0000009144 00000 n 
-0000009281 00000 n 
-0000018304 00000 n 
-0000018441 00000 n 
-0000027688 00000 n 
-0000027826 00000 n 
-0000034853 00000 n 
-0000034979 00000 n 
-0000035110 00000 n 
-0000035244 00000 n 
-0000035382 00000 n 
-0000035506 00000 n 
-0000035635 00000 n 
-0000035767 00000 n 
-0000035903 00000 n 
-0000036031 00000 n 
-0000036158 00000 n 
-0000036287 00000 n 
-0000036420 00000 n 
-0000036522 00000 n 
-0000036871 00000 n 
-0000036957 00000 n 
+0000009194 00000 n 
+0000009331 00000 n 
+0000018354 00000 n 
+0000018491 00000 n 
+0000027738 00000 n 
+0000027876 00000 n 
+0000034966 00000 n 
+0000035092 00000 n 
+0000035223 00000 n 
+0000035357 00000 n 
+0000035495 00000 n 
+0000035619 00000 n 
+0000035748 00000 n 
+0000035880 00000 n 
+0000036016 00000 n 
+0000036144 00000 n 
+0000036271 00000 n 
+0000036400 00000 n 
+0000036533 00000 n 
+0000036635 00000 n 
+0000036984 00000 n 
+0000037070 00000 n 
 trailer
 <<
 /Size 27
 /Root 26 0 R
 /Info 25 0 R
-/ID [ <5501B8602BE115A98BB2B995927527DC> <5501B8602BE115A98BB2B995927527DC> ]
+/ID [ <F597F437B2321EB245E79AF64E570548> <F597F437B2321EB245E79AF64E570548> ]
 >>
 startxref
-37061
+37174
 %%EOF
