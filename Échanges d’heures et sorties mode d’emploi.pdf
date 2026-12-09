@@ -10,7 +10,7 @@
 endobj
 4 0 obj
 <<
-/Length 8579
+/Length 8830
 >>
 stream
 0.5670000000000001 w
@@ -143,20 +143,22 @@ BT
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
 31.1811023622047259 399.9347244094488474 Td
-(- Exports : « Toutes mes possibilités \(PDF\) » \(toutes vos heures\) et « Toutes les solutions de cette heure ».) Tj
+(- Exports : « Toutes les possibilités \(PDF\) » \(toutes les heures de l'enseignant choisi\) et « Toutes les solutions de cette heure ».) Tj
+T* (L'écran parle de l'enseignant choisi \(« Emploi du temps de Mme X »\) : la vie scolaire s'en sert aussi pour les autres. Les messages et) Tj
+T* (la fiche d'échange restent rédigés au nom de l'enseignant, qui les envoie.) Tj
 ET
 BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 377.1328346456692771 Td
+31.1811023622047259 355.9070078740157328 Td
 (2. Voyage ou sortie) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 360.9753543307086829 Td
+31.1811023622047259 339.7495275590551387 Td
 (- Créez une fiche par sortie, dans l'ordre des étapes : nom, classes qui partent, dates et horaires, accompagnateurs. Les dates) Tj
 T* (viennent avant les accompagnateurs, parce que le classement de ceux-ci dépend des heures que la sortie libère à ces dates. Si des) Tj
 T* (élèves restent, indiquez leur nombre et la ou les classes de regroupement ; une classe qui part et qui est choisie garde son emploi du) Tj
@@ -166,7 +168,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 312.8544094488188421 Td
+31.1811023622047259 291.6285826771653547 Td
 (- Classes et accompagnateurs : touchez « 6e », « 5e »... pour prendre \(ou retirer\) tout le niveau d'un coup. Les professeurs des) Tj
 T* (classes qui partent sont proposés en tête des accompagnateurs, d'abord ceux que la sortie libère le plus \(« libéré 6 h »\) ; « ailleurs ») Tj
 T* (compte leurs autres cours pendant la sortie, qu'il faudra faire remplacer s'ils partent.) Tj
@@ -175,7 +177,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 275.3463779527559154 Td
+31.1811023622047259 254.1205511811023143 Td
 (- Plusieurs sorties peuvent être prévues, à des moments différents ou en même temps. Pour retirer une sortie saisie par erreur ou) Tj
 T* (abandonnée, touchez la croix en haut à droite de son cadre : une confirmation est demandée. Une classe ou un accompagnateur déjà) Tj
 T* (engagé dans une autre sortie au même moment est signalé.) Tj
@@ -184,7 +186,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 237.8383464566928751 Td
+31.1811023622047259 216.6125196850393877 Td
 (- « Trouver le meilleur créneau » compare les créneaux des deux semaines autour de la date choisie, en tenant compte des autres) Tj
 T* (sorties : cours manqués par les élèves qui partent, heures sans professeur, études, heures en plus, retours exprès.) Tj
 ET
@@ -192,7 +194,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 210.9432283464566353 Td
+31.1811023622047259 189.7174015748031479 Td
 (- « Proposer l'emploi du temps » calcule le plan pour toutes les sorties ensemble. Seuls les enseignants concernés \(ceux dont des) Tj
 T* (classes partent\) sont sollicités, dans la limite de leurs heures libérées : seulement à l'heure même où ils sont libérés \(professeurs) Tj
 T* (habituels de la classe en premier\), jamais sur une heure où ils n'avaient pas cours. Un enseignant non concerné ne reçoit jamais) Tj
@@ -202,7 +204,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 162.8222834645669082 Td
+31.1811023622047259 141.5964566929134207 Td
 (- « Attribuer » dans la répartition, ou un clic sur une heure libérée dans la grille, confie à un enseignant un cours sans professeur à) Tj
 T* (l'une de ses heures libérées.) Tj
 ET
@@ -210,7 +212,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 135.9271653543306684 Td
+31.1811023622047259 114.7013385826770673 Td
 (- L'équilibre se mesure en part des heures libérées : chacun assure la même proportion des heures dont la sortie le libère \(6 sur 12) Tj
 T* (vaut 3 sur 6\), et non le même nombre d'heures. L'écart affiché est en points, entre la part la plus haute et la plus basse ; « Équilibrer la) Tj
 T* (répartition » place les heures encore en étude et rapproche les parts.) Tj
@@ -219,7 +221,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 98.4191338582677417 Td
+31.1811023622047259 77.1933070866141406 Td
 (- Les responsables de niveau ne sont jamais sollicités d'office. La case « Inclure les responsables de niveau » \(sous « Équilibrer la) Tj
 T* (répartition », ou dans les options avancées\) les fait entrer dans la répartition comme les autres enseignants libérés, uniquement sur) Tj
 T* (les heures dont la sortie les libère.) Tj
@@ -466,7 +468,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 9109
+/Length 9136
 >>
 stream
 0.5670000000000001 w
@@ -565,16 +567,17 @@ BT
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
 31.1811023622047259 483.8062204724408844 Td
-(- Échanges : le deuxième écran montre en grand votre emploi du temps, avec le nombre de solutions de chaque heure et les heures) Tj
-T* (rendues proposées ; on peut y toucher l'heure à faire remplacer. L'écran principal réduit alors sa grille et donne la place aux solutions.) Tj
-T* (Touchez « Côte à côte » sous une solution : les deux emplois du temps s'affichent sur le deuxième écran, au lieu de la fenêtre de) Tj
-T* (comparaison. Les noms en haut permettent de passer d'un collègue à l'autre, « ‹ Mon emploi du temps » revient à votre grille.) Tj
+(- Échanges : le deuxième écran montre en grand l'emploi du temps de l'enseignant choisi, avec le nombre de solutions de chaque) Tj
+T* (heure et les heures rendues proposées ; on peut y toucher l'heure à faire remplacer. L'écran principal réduit alors sa grille et donne la) Tj
+T* (place aux solutions. Touchez « Côte à côte » sous une solution : les deux emplois du temps s'affichent sur le deuxième écran, au lieu) Tj
+T* (de la fenêtre de comparaison. Les noms en haut permettent de passer d'un collègue à l'autre, « ‹ Mon emploi du temps » revient à) Tj
+T* (votre grille.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 435.6852755905511572 Td
+31.1811023622047259 425.0723622047244135 Td
 (- Lecture « De près » \(second moniteur\) : tout le détail. Lecture « De loin » \(vidéoprojecteur, écran tourné vers un collègue\) :) Tj
 T* (l'essentiel, en plus grand. Le choix se fait en haut du deuxième écran et reste gardé sur cet appareil.) Tj
 ET
@@ -582,7 +585,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 408.7901574803149742 Td
+31.1811023622047259 398.1772440944881737 Td
 (- Absences : le deuxième écran montre l'heure sur laquelle vous venez de cliquer, avec l'emploi du temps de l'absent et des) Tj
 T* (remplaçants comparés. « Retenir » y fonctionne aussi ; les flèches du clavier passent d'une heure à l'autre.) Tj
 ET
@@ -590,7 +593,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 381.8950393700787345 Td
+31.1811023622047259 371.2821259842519339 Td
 (- Avec Chrome ou Edge, la fenêtre se place d'elle-même sur l'autre écran : le navigateur demande une seule fois l'autorisation de) Tj
 T* (gérer les fenêtres sur tous vos écrans. Avec Firefox, Safari ou si l'autorisation est refusée, la fenêtre s'ouvre sur l'écran principal avec) Tj
 T* (un encadré qui explique la marche à suivre : faites-la glisser sur l'autre écran \(sous Windows, Windows + Maj + flèche droite l'y) Tj
@@ -600,7 +603,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 333.7740944881889504 Td
+31.1811023622047259 323.1611811023622067 Td
 (- Rien n'est copié ni envoyé : la fenêtre est écrite par l'écran principal. Elle se ferme quand vous verrouillez le logiciel ou fermez) Tj
 T* (l'onglet principal. Si le navigateur la bloque, autorisez les fenêtres pour ce fichier \(icône à droite de la barre d'adresse\).) Tj
 ET
@@ -608,14 +611,14 @@ BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 300.3592913385825796 Td
+31.1811023622047259 289.7463779527558927 Td
 (Absences) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 284.2018110236219854 Td
+31.1811023622047259 273.5888976377952986 Td
 (L'onglet « Absences » couvre une absence, courte ou longue : il liste chaque heure à remplacer et, par défaut, envoie la classe en) Tj
 T* (étude. Vous cliquez un remplaçant pour retenir son nom ; les heures assurées sont des heures supplémentaires \(HSE\).) Tj
 ET
@@ -623,7 +626,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 257.3066929133858594 Td
+31.1811023622047259 246.6937795275590588 Td
 (- Une absence qui ne compte aucun jour de classe \(hors de l'année scolaire, pendant les vacances, un jour férié ou un week-end\) est) Tj
 T* (signalée avant d'être ajoutée : elle ne changerait aucun remplacement. « Ajouter quand même » la garde, par exemple pour préparer) Tj
 T* (la rentrée suivante.) Tj
@@ -632,7 +635,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 219.798661417322819 Td
+31.1811023622047259 209.1857480314960185 Td
 (- Pour chaque heure, les enseignants libres sont classés du plus adapté au moins adapté \(même matière et même niveau d'abord, le) Tj
 T* (premier est « suggéré »\). Un enseignant déjà retenu sur ce créneau, absent ce jour-là ou responsable de niveau n'est pas proposé.) Tj
 ET
@@ -640,7 +643,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 192.9035433070865793 Td
+31.1811023622047259 182.2906299212597787 Td
 (- « Couvrir au mieux » retient en une fois la meilleure répartition possible pour les heures encore en étude : d'abord le plus d'heures) Tj
 T* (couvertes, puis les professeurs de la matière et du niveau, ceux qui connaissent la classe et ceux déjà présents sur la demi-journée,) Tj
 T* (en répartissant les heures entre les collègues, trois au plus par personne et par semaine. Le bouton annonce le résultat avant qu'on le) Tj
@@ -651,7 +654,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 134.1696850393700515 Td
+31.1811023622047259 123.556771653543251 Td
 (- Pendant une sortie \(onglet Sorties\), les cours des classes parties ne sont pas à remplacer, et les professeurs que la sortie libère sont) Tj
 T* (proposés en premier pour remplacer un absent, sur leurs heures libérées que la sortie n'emploie pas déjà. Ces heures ne comptent) Tj
 T* (pas dans le plafond de 3 heures. Elles sont marquées « libéré par la sortie, à signaler au CPE » et « Couvrir au mieux » les présente) Tj
@@ -661,7 +664,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 86.0487401574803243 Td
+31.1811023622047259 75.4358267716535238 Td
 (- Pack de diffusion : un seul PDF \(tableau de remplacement puis emplois du temps modifiés\) et les messages aux professeurs et aux) Tj
 T* (parents, prêts à copier dans École Directe. Le téléchargement passe les remplacements retenus sans réponse à « demandé ».) Tj
 ET
@@ -1350,8 +1353,8 @@ endobj
 endobj
 29 0 obj
 <<
-/Producer (jsPDF 2.5.1)
-/CreationDate (D:20261209185500-00'00')
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261209212026-00'00')
 >>
 endobj
 30 0 obj
@@ -1365,43 +1368,43 @@ endobj
 xref
 0 31
 0000000000 65535 f 
-0000048026 00000 n 
-0000049880 00000 n 
+0000048304 00000 n 
+0000050158 00000 n 
 0000000015 00000 n 
 0000000152 00000 n 
-0000008783 00000 n 
-0000008920 00000 n 
-0000018304 00000 n 
-0000018441 00000 n 
-0000027602 00000 n 
-0000027740 00000 n 
-0000037396 00000 n 
-0000037535 00000 n 
-0000047105 00000 n 
-0000047244 00000 n 
-0000048115 00000 n 
-0000048241 00000 n 
-0000048372 00000 n 
-0000048506 00000 n 
-0000048644 00000 n 
-0000048768 00000 n 
-0000048897 00000 n 
-0000049029 00000 n 
-0000049165 00000 n 
-0000049293 00000 n 
-0000049420 00000 n 
-0000049549 00000 n 
-0000049682 00000 n 
-0000049784 00000 n 
-0000050133 00000 n 
-0000050219 00000 n 
+0000009034 00000 n 
+0000009171 00000 n 
+0000018555 00000 n 
+0000018692 00000 n 
+0000027880 00000 n 
+0000028018 00000 n 
+0000037674 00000 n 
+0000037813 00000 n 
+0000047383 00000 n 
+0000047522 00000 n 
+0000048393 00000 n 
+0000048519 00000 n 
+0000048650 00000 n 
+0000048784 00000 n 
+0000048922 00000 n 
+0000049046 00000 n 
+0000049175 00000 n 
+0000049307 00000 n 
+0000049443 00000 n 
+0000049571 00000 n 
+0000049698 00000 n 
+0000049827 00000 n 
+0000049960 00000 n 
+0000050062 00000 n 
+0000050411 00000 n 
+0000050497 00000 n 
 trailer
 <<
 /Size 31
 /Root 30 0 R
 /Info 29 0 R
-/ID [ <59F4AC0595534C3ADD53F44D9E0A545D> <59F4AC0595534C3ADD53F44D9E0A545D> ]
+/ID [ <91316FF7ADB7D9445310D3F09F0EA0E8> <91316FF7ADB7D9445310D3F09F0EA0E8> ]
 >>
 startxref
-50323
+50601
 %%EOF
