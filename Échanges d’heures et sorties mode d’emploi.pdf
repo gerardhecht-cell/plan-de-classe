@@ -10,7 +10,7 @@
 endobj
 4 0 obj
 <<
-/Length 8852
+/Length 8922
 >>
 stream
 0.5670000000000001 w
@@ -66,42 +66,43 @@ BT
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
 31.1811023622047259 643.4421259842520158 Td
-(- Professeurs : l'emploi du temps d'une classe ou d'un enseignant, semaine par semaine ; une heure pour un devoir, une évaluation ou) Tj
-T* (un cours à assurer, seul ou par une inversion avec un collègue.) Tj
+(- Professeurs : comme dans Échanges, l'emploi du temps d'une classe indique, sur chaque heure d'un collègue, le nombre) Tj
+T* (d'échanges possibles pour la récupérer, et met en évidence les études en classe entière ; l'emploi du temps d'une classe ou d'un) Tj
+T* (enseignant.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 616.5470078740156623 Td
+31.1811023622047259 605.9340944881889754 Td
 (- Absences : chaque heure à remplacer, les remplaçants classés, la charge des salles d'étude.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 600.2648031496062231 Td
+31.1811023622047259 589.6518897637795362 Td
 (- Bilan : qui a remplacé qui et quand, suivi des heures Pacte RCD, fiches PDF et tableau Excel.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 583.9825984251967839 Td
+31.1811023622047259 573.369685039370097 Td
 (- Données : import des PDF d'EDT \(avec date d'effet en cours d'année\), calendrier, effectifs des classes et des groupes.) Tj
 ET
 BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 561.1807086614173841 Td
+31.1811023622047259 550.5677952755904698 Td
 (1. Échanges d'heures) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 545.0232283464566763 Td
+31.1811023622047259 534.4103149606298757 Td
 (- Dans la barre de l'onglet, choisissez l'enseignant, sa salle et la date à partir de laquelle chercher. La semaine SI ou SP et, s'il y a) Tj
 T* (lieu, la période de l'emploi du temps se règlent dans Données, Calendrier.) Tj
 ET
@@ -109,7 +110,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 518.1281102362204365 Td
+31.1811023622047259 507.5151968503936928 Td
 (- Cliquez sur l'heure à faire remplacer. Le chiffre de chaque case indique le nombre de solutions ; « + N à trois » signale les échanges) Tj
 T* (à trois, avec un troisième collègue en relais.) Tj
 ET
@@ -117,7 +118,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 491.2329921259841967 Td
+31.1811023622047259 480.620078740157453 Td
 (- Les solutions s'affichent au fur et à mesure : échange avec un collègue, déplacement sur une heure d'étude de la classe, échange à) Tj
 T* (trois. « Meilleures solutions » montre d'abord les collègues qui peuvent prendre la classe \(les trois meilleurs\), puis les heures d'étude ;) Tj
 T* (chaque groupe classe d'abord les collègues déjà présents, puis sans matière en double, puis au plus tôt. On choisit directement, sans) Tj
@@ -127,7 +128,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 443.1120472440944695 Td
+31.1811023622047259 432.4991338582677258 Td
 (- Choix direct dans l'emploi du temps : touchez le nom d'un collègue \(ou « étude »\) sur une heure rendue, en pointillés. Sa solution) Tj
 T* (s'affiche en haut des résultats, avec les modifications de l'emploi du temps de la classe ; « Valider : message et fiche » prépare le) Tj
 T* (message et la fiche, « Annuler le choix » \(ou un nouveau toucher sur la même case\) la retire. Cela marche aussi depuis le deuxième) Tj
@@ -137,7 +138,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 394.9911023622047423 Td
+31.1811023622047259 384.3781889763779418 Td
 (- Repères en orange : « retour exprès » quand le collègue n'a pas cours sur la demi-journée ; « matière en double » quand la classe) Tj
 T* (aurait deux fois la même matière dans la demi-journée ou la journée ; la salle spécialisée du collègue est indiquée.) Tj
 ET
@@ -145,7 +146,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 368.0959842519685026 Td
+31.1811023622047259 357.4830708661417589 Td
 (- « Emplois du temps côte à côte » montre les grilles des enseignants concernés. « Message et fiche » prépare le message au) Tj
 T* (collègue, le message à la vie scolaire et la fiche PDF d'échange à faire signer.) Tj
 ET
@@ -153,7 +154,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 341.2008661417322628 Td
+31.1811023622047259 330.5879527559055191 Td
 (- Le message au collègue part d'un modèle : un modèle par défaut \(amical, vouvoiement\) et trois autres au choix \(amical avec) Tj
 T* (tutoiement, cordial, court\). Le texte reste modifiable avant l'envoi ; « Modifier les modèles » permet de les retoucher, d'en ajouter un et) Tj
 T* (de choisir celui par défaut.) Tj
@@ -162,7 +163,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 303.6928346456693362 Td
+31.1811023622047259 293.0799212598425356 Td
 (- Exports : « Toutes les possibilités \(PDF\) » \(toutes les heures de l'enseignant choisi\) et « Toutes les solutions de cette heure ».) Tj
 T* (L'écran parle de l'enseignant choisi \(« Emploi du temps de Mme X »\) : la vie scolaire s'en sert aussi pour les autres. Les messages et) Tj
 T* (la fiche d'échange restent rédigés au nom de l'enseignant, qui les envoie.) Tj
@@ -171,14 +172,14 @@ BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 259.6651181102362216 Td
+31.1811023622047259 249.052204724409421 Td
 (2. Voyage ou sortie) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 243.5076377952756275 Td
+31.1811023622047259 232.8947244094488269 Td
 (- Créez une fiche par sortie, dans l'ordre des étapes : nom, classes qui partent, dates et horaires, accompagnateurs. Les dates) Tj
 T* (viennent avant les accompagnateurs, parce que le classement de ceux-ci dépend des heures que la sortie libère à ces dates. Si des) Tj
 T* (élèves restent, indiquez leur nombre et la ou les classes de regroupement ; une classe qui part et qui est choisie garde son emploi du) Tj
@@ -188,7 +189,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 195.3866929133857866 Td
+31.1811023622047259 184.7737795275590997 Td
 (- Classes et accompagnateurs : touchez « 6e », « 5e »... pour prendre \(ou retirer\) tout le niveau d'un coup. Les professeurs des) Tj
 T* (classes qui partent sont proposés en tête des accompagnateurs, d'abord ceux que la sortie libère le plus \(« libéré 6 h »\) ; « ailleurs ») Tj
 T* (compte leurs autres cours pendant la sortie, qu'il faudra faire remplacer s'ils partent.) Tj
@@ -197,7 +198,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 157.87866141732286 Td
+31.1811023622047259 147.2657480314960594 Td
 (- Plusieurs sorties peuvent être prévues, à des moments différents ou en même temps. Pour retirer une sortie saisie par erreur ou) Tj
 T* (abandonnée, touchez la croix en haut à droite de son cadre : une confirmation est demandée. Une classe ou un accompagnateur déjà) Tj
 T* (engagé dans une autre sortie au même moment est signalé.) Tj
@@ -206,7 +207,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 120.3706299212598196 Td
+31.1811023622047259 109.7577165354330191 Td
 (- Élèves qui ne partent pas \(étape 5\) : regroupés dans une classe qui reste, ou dans une classe qui part et garde alors son emploi du) Tj
 T* (temps pour eux ; ou pris en charge selon un aménagement particulier. Dans ce dernier cas, le bouton « Le saisir » ouvre, pour chaque) Tj
 T* (semaine de la sortie, la grille des élèves restants \(Données, Import des EDT, « Emploi du temps d'une semaine particulière »\) :) Tj
@@ -227,7 +228,7 @@ BT
 8.8499999999999996 TL
 0.333 0.384 0.478 rg
 530.1238976377952667 15.5905511811023416 Td
-(Page 1 / 6) Tj
+(Page 1 / 7) Tj
 ET
 endstream
 endobj
@@ -429,7 +430,7 @@ BT
 8.8499999999999996 TL
 0.333 0.384 0.478 rg
 530.1238976377952667 15.5905511811023416 Td
-(Page 2 / 6) Tj
+(Page 2 / 7) Tj
 ET
 endstream
 endobj
@@ -650,7 +651,7 @@ BT
 8.8499999999999996 TL
 0.333 0.384 0.478 rg
 530.1238976377952667 15.5905511811023416 Td
-(Page 3 / 6) Tj
+(Page 3 / 7) Tj
 ET
 endstream
 endobj
@@ -861,7 +862,7 @@ BT
 8.8499999999999996 TL
 0.333 0.384 0.478 rg
 530.1238976377952667 15.5905511811023416 Td
-(Page 4 / 6) Tj
+(Page 4 / 7) Tj
 ET
 endstream
 endobj
@@ -875,7 +876,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Length 9147
+/Length 9027
 >>
 stream
 0.5670000000000001 w
@@ -969,57 +970,61 @@ BT
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
 31.1811023622047259 427.2493700787401281 Td
-(- L'onglet Professeurs sert aux enseignants comme à la vie scolaire, sur le poste où les emplois du temps sont chargés.) Tj
+(- L'onglet Professeurs part d'un principe : l'enseignant qui l'ouvre cherche une heure de la semaine à faire avec une classe, à la place) Tj
+T* (d'une étude ou du cours d'un collègue. Il sert aussi à la vie scolaire, sur le poste où les emplois du temps sont chargés.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 410.9671653543306888 Td
-(- « Consulter un emploi du temps » : choisissez une classe ou un enseignant et une semaine ; la grille donne les dates réelles,) Tj
-T* (l'emploi du temps propre à la semaine quand il existe \(semaine particulière, élèves restants, changements saisis\), les jours fermés, les) Tj
-T* (sorties et les absences \(sans motif\).) Tj
+31.1811023622047259 400.3542519685039451 Td
+(- « Récupérer une heure avec une classe » fonctionne comme Échanges : choisissez l'enseignant, la classe \(ses classes d'abord\),) Tj
+T* (l'objet \(devoir, évaluation, cours à assurer\) et la semaine. L'emploi du temps de la classe s'affiche aux couleurs des PDF d'EDT. Sur) Tj
+T* (chaque heure d'un collègue que l'enseignant peut récupérer \(cours d'une heure en classe entière, enseignant libre\), un bouton donne) Tj
+T* (le nombre de possibilités d'échange : une heure de l'enseignant avec la classe, cette semaine ou la suivante, où le collègue est libre.) Tj
+T* (Les études en classe entière \(et les heures sans cours entre deux cours\) sont mises en évidence, avec « Prendre cette heure » quand) Tj
+T* (l'enseignant est libre.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 373.4591338582677054 Td
-(- « Trouver une heure » : choisissez l'enseignant, la classe, l'objet \(devoir, évaluation, cours à assurer\), la durée et la période. Pour) Tj
-T* (une heure, le logiciel propose les heures libres \(la classe est au collège sans cours, ou en étude, l'enseignant aussi, avec une salle) Tj
-T* (libre\) et les inversions : un collègue qui a la classe à cette heure prend en échange une heure de l'enseignant avec la même classe, à) Tj
-T* (une heure où il est libre.) Tj
+31.1811023622047259 331.0074803149606169 Td
+(- Un clic sur le nombre ouvre les possibilités, les meilleures d'abord \(même semaine, sans retour exprès, sans la classe deux fois le) Tj
+T* (même jour\). « Choisir » prépare le message au collègue ; sans possibilité, « Préparer un message » lui demande comment s'arranger.) Tj
+T* (Pour une étude, le message va à la vie scolaire. Les enseignants d'EPS ne sont proposés que si la case est cochée ; les sorties, les) Tj
+T* (absences et les jours fermés sont exclus.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 325.3381889763779782 Td
-(- Pour deux heures de suite : celles que l'enseignant a déjà avec la classe, une heure libre accolée à l'un de ses cours avec elle, deux) Tj
-T* (heures libres de suite, ou l'heure d'un collègue accolée à l'un de ses cours, par inversion. Les cours d'une heure en classe entière sont) Tj
-T* (seuls échangés ; les enseignants d'EPS ne sont proposés que si la case est cochée.) Tj
+31.1811023622047259 282.8865354330708897 Td
+(- Une fois l'accord obtenu, « Inscrire dans l'emploi du temps de la semaine » ajoute l'échange \(les deux cours échangés\) ou l'heure) Tj
+T* (prise sur l'étude aux saisies de la semaine \(Données, Import des EDT, annulables une par une\) : Sorties, Absences et Salles en) Tj
+T* (tiennent compte.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 287.8301574803149379 Td
-(- Les pistes sont classées : même semaine d'abord, puis sans déplacement exprès. « Choisir » prépare le message \(au collègue pour) Tj
-T* (une inversion, à la vie scolaire sinon\). Une fois l'accord obtenu, « Inscrire dans l'emploi du temps de la semaine » l'ajoute aux saisies) Tj
-T* (de la semaine \(Données, Import des EDT, annulables une par une\) : Sorties, Absences et Salles en tiennent compte.) Tj
+31.1811023622047259 245.3785039370078493 Td
+(- « Consulter un emploi du temps » : une classe ou un enseignant, semaine par semaine, avec les dates réelles et les couleurs des) Tj
+T* (matières des PDF d'EDT ; l'emploi du temps propre à la semaine quand il existe \(semaine particulière, élèves restants, changements) Tj
+T* (saisis\), les jours fermés, les sorties et les absences \(sans motif\).) Tj
 ET
 BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 243.8024409448818233 Td
+31.1811023622047259 201.3507874015747348 Td
 (Salles d'étude) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 227.6449606299212292 Td
+31.1811023622047259 185.1933070866141406 Td
 (- L'onglet Salles montre, pour la semaine impaire ou paire, le remplissage de chaque salle d'étude à chaque heure, y compris les) Tj
 T* (élèves des enseignants absents saisis dans l'onglet Absences.) Tj
 ET
@@ -1027,7 +1032,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 200.7498425196849894 Td
+31.1811023622047259 158.2981889763779009 Td
 (- Un clic sur un créneau ouvre ses dates à venir. Pour chaque cours d'absent, les remplaçants possibles sont classés : un clic sur un) Tj
 T* (nom affiche son emploi du temps, « Retenir » sous sa grille le choisit et la classe sort de l'étude.) Tj
 ET
@@ -1035,21 +1040,21 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 173.8547244094487496 Td
+31.1811023622047259 131.4030708661416611 Td
 (- Les autres professeurs libres à cette heure sont aussi listés ; un professeur qui viendrait exprès peut être retenu depuis sa grille.) Tj
 ET
 BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 151.0528346456692361 Td
+31.1811023622047259 108.6011811023621476 Td
 (Bilan et suivi Pacte RCD) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 134.895354330708642 Td
+31.1811023622047259 92.4437007874015535 Td
 (- L'onglet Bilan calcule, sur les dates choisies \(depuis la rentrée, entre deux vacances, par exemple « Toussaint - Noël », un mois ou) Tj
 T* (des dates libres\), qui a remplacé qui et quand, à partir des absences saisies et des sorties enregistrées dans l'historique.) Tj
 ET
@@ -1057,19 +1062,9 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 108.0002362204724022 Td
+31.1811023622047259 65.5485826771653137 Td
 (- Chaque heure est calculée avec l'emploi du temps en vigueur à sa date ; le remplaçant retenu fait foi, même si les règles ont changé) Tj
 T* (depuis.) Tj
-ET
-BT
-/F1 9 Tf
-10.6199999999999992 TL
-0.235 0.298 0.4 rg
-31.1811023622047259 81.1051181102361625 Td
-(- Le Bilan sépare deux natures d'heures. Heures en plus : l'enseignant n'avait pas cours et remplace un collègue absent, ou couvre) Tj
-T* (une sortie ; ce sont elles qui comptent pour le Pacte RCD. Heures libérées par une sortie : l'enseignant devait faire cours, mais sa) Tj
-T* (classe est en sortie ; il remplace sur son temps de service, sans heure en plus. Deux tableaux distincts, et la colonne « Nature » du) Tj
-T* (détail heure par heure.) Tj
 ET
 BT
 /F1 7.5 Tf
@@ -1083,7 +1078,7 @@ BT
 8.8499999999999996 TL
 0.333 0.384 0.478 rg
 530.1238976377952667 15.5905511811023416 Td
-(Page 5 / 6) Tj
+(Page 5 / 7) Tj
 ET
 endstream
 endobj
@@ -1097,7 +1092,7 @@ endobj
 endobj
 14 0 obj
 <<
-/Length 9841
+/Length 9583
 >>
 stream
 0.5670000000000001 w
@@ -1107,6 +1102,16 @@ BT
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
 31.1811023622047259 803.0553543307086102 Td
+(- Le Bilan sépare deux natures d'heures. Heures en plus : l'enseignant n'avait pas cours et remplace un collègue absent, ou couvre) Tj
+T* (une sortie ; ce sont elles qui comptent pour le Pacte RCD. Heures libérées par une sortie : l'enseignant devait faire cours, mais sa) Tj
+T* (classe est en sortie ; il remplace sur son temps de service, sans heure en plus. Deux tableaux distincts, et la colonne « Nature » du) Tj
+T* (détail heure par heure.) Tj
+ET
+BT
+/F1 9 Tf
+10.6199999999999992 TL
+0.235 0.298 0.4 rg
+31.1811023622047259 754.934409448818883 Td
 (- Le suivi Pacte RCD donne, pour chaque enseignant engagé, l'engagement de l'année \(Données, Règles\), les heures en plus faites,) Tj
 T* (prévues et restantes, le détail entre deux vacances et le rythme par rapport à l'engagement. Les heures libérées par une sortie n'y) Tj
 T* (entrent pas : elles sont indiquées à part, colonne « Libérées \(hors Pacte\) ».) Tj
@@ -1115,21 +1120,21 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 765.5473228346456835 Td
+31.1811023622047259 717.4263779527558427 Td
 (- Exports : fiche synthèse \(PDF\), suivi Pacte RCD \(PDF, une page par enseignant avec chaque heure datée\) et tableau Excel.) Tj
 ET
 BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 742.7454330708661701 Td
+31.1811023622047259 694.6244881889763292 Td
 (Effectifs et études) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 726.5879527559054623 Td
+31.1811023622047259 678.4670078740157351 Td
 (L'onglet « Données » > « Effectifs » sert à peupler les études au plus juste quand des élèves sont en option ou en demi-groupe. Les) Tj
 T* (études comptent alors l'effectif réel de chaque groupe au lieu d'une demi-classe approximative.) Tj
 ET
@@ -1137,7 +1142,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 699.6928346456692225 Td
+31.1811023622047259 651.5718897637794953 Td
 (- Dès que les emplois du temps sont importés, la grille des groupes se construit automatiquement à partir de l'EDT, sans effectif : les) Tj
 T* (cases bleutées indiquent, pour chaque classe, les groupes repérés dans l'emploi du temps \(LV2, latin, LLC, académies...\) dont) Tj
 T* (l'effectif reste à saisir.) Tj
@@ -1146,7 +1151,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 662.1848031496062958 Td
+31.1811023622047259 614.0638582677165687 Td
 (- Pour remplir les effectifs, déposez les exports Charlemagne \(format .xlsx\) : les listes « Élèves par classe et leurs options » \(une ou) Tj
 T* (plusieurs ; colonne Options séparées par des tirets\) et/ou le fichier de synthèse « effectif options » \(une ligne par classe, une colonne) Tj
 T* ( p a r   o p t i o n \) .   L ' i n f o b u l l e  $Ø   d u   t i t r e   r a p p e l l e   l e s   d o c u m e n t s   e t   l e u r   f o r m a t .   L e c t u r e   d a n s   l e   n a v i g a t e u r ,   a u c u n   n o m   d ' é l è v e   c o n s e r v é .) Tj
@@ -1155,7 +1160,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 624.6767716535432555 Td
+31.1811023622047259 576.5558267716535283 Td
 (- Si vous chargez les deux sources, l'effectif est affiché en couleur pour une vérification rapide : vert = listes et synthèse égales,) Tj
 T* (orange = 1 ou 2 d'écart, rouge au-delà. En cas de différence, la liste de classe fait foi.) Tj
 ET
@@ -1163,7 +1168,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 597.7816535433070158 Td
+31.1811023622047259 549.6607086614172886 Td
 (- Quand l'emploi du temps indique un demi-groupe \(marqueur GR1 ou GR2 sur la cible du cours, par exemple 3E1GR1 ou [6E4GR2]\),) Tj
 T* (l'appli compte d'office la moitié de l'effectif de la classe. La cellule est grisée et la valeur s'affiche en italique : c'est une déduction, pas) Tj
 T* (une saisie. Elle reste modifiable si le partage n'est pas exactement par moitié. C'est le cas des demi-groupes de SVT, des CPS et des) Tj
@@ -1173,7 +1178,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 549.6607086614172886 Td
+31.1811023622047259 501.5397637795275045 Td
 (- Attention aux groupes « hors synthèse » qui restent sur fond jaune \(colonne Soutien\) : ils existent dans l'emploi du temps, ne figurent) Tj
 T* (dans aucun document d'effectifs, et l'emploi du temps n'indique pas de demi-groupe. L'appli vous demande de saisir leur effectif à la) Tj
 T* (main. Sans saisie, ils comptent pour 0 élève : toute la classe est alors comptée en étude. Saisissez-les pour un comptage juste \(par) Tj
@@ -1183,7 +1188,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 501.5397637795275045 Td
+31.1811023622047259 453.4188188976377774 Td
 (- La colonne « Eff. » \(effectif de la classe\) est modifiable ; une classe sans effectif prend l'« Effectif par défaut » réglé en haut du) Tj
 T* ( t a b l e a u .   S i   e l l e   c h a n g e   p a r c e   q u ' u n   é l è v e   a r r i v e   o u   p a r t   e n   c o u r s   d ' a n n é e ,   l a   l i g n e   l e   s i g n a l e   \(&  \)   :   m e t t e z   à   j o u r   l e s   o p t i o n s ,   c a r   l a   L V 2) Tj
 T* (\(espagnol + allemand\) doit toujours égaler l'effectif de la classe.) Tj
@@ -1192,7 +1197,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 464.0317322834645779 Td
+31.1811023622047259 415.9107874015747939 Td
 ( -   C h a q u e   s a i s i e ,   c h a q u e   d é p ô t   d e   f i c h i e r   s ' e n r e g i s t r e   a u s s i t ô t ,   s a n s   b o u t o n   à   c l i q u e r .   «  !¶   A n n u l e r   l a   d e r n i è r e   m o d i f i c a t i o n   »   \( e n   h a u t   o u) Tj
 T* (en bas du tableau\) revient en arrière, pas à pas, jusqu'à vingt fois. Il en va de même pour le calendrier et pour les dates des périodes.) Tj
 T* (Une saisie incomplète ou incohérente \(date manquante, période qui commence avant la précédente\) n'est pas enregistrée : l'écran) Tj
@@ -1202,7 +1207,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 415.9107874015747939 Td
+31.1811023622047259 367.7898425196850098 Td
 (- Effet sur les études : un enseignant absent qui n'avait qu'un groupe n'envoie en étude que les élèves de ce groupe ; les élèves non) Tj
 T* (inscrits à une option sont comptés en permanence avec leur nombre exact. Une LV2 ne crée jamais d'étude par elle-même : espagnol) Tj
 T* (et allemand sont enseignés en même temps, personne n'est en permanence.) Tj
@@ -1211,7 +1216,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 378.4027559055118104 Td
+31.1811023622047259 330.2818110236220264 Td
 (- Dans la vue « Salles » > « Salles d'étude », chaque case et chaque indicateur de pic sont colorés selon le taux de remplissage de la) Tj
 T* (salle : vert jusqu'à 66 %, orange de 66 % à 100 %, rouge au-delà.) Tj
 ET
@@ -1219,21 +1224,21 @@ BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 344.9879527559054964 Td
+31.1811023622047259 296.8670078740157123 Td
 (Règles appliquées) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 328.8304724409448454 Td
+31.1811023622047259 280.7095275590551182 Td
 (- Les cours sont traités en classe entière, en distinguant les semaines impaires et paires et les périodes de l'année.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 312.5482677165354062 Td
+31.1811023622047259 264.427322834645679 Td
 (- Les enseignants d'EPS ne sont pas sollicités pour les échanges d'heures \(cours sur 2 heures, parfois hors du collège\) ; pendant une) Tj
 T* (sortie, les élèves privés d'EPS sont placés dans une salle de cours.) Tj
 ET
@@ -1241,14 +1246,14 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 285.6531496062991664 Td
+31.1811023622047259 237.5322047244094392 Td
 (- Physique-chimie, SVT, technologie, éducation musicale et arts plastiques se font dans leur salle spécialisée.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 269.3709448818897272 Td
+31.1811023622047259 221.25 Td
 (- Un enseignant n'est proposé que sur une heure dont la sortie le libère ; un collègue choisi à la main sur une heure où il n'avait pas) Tj
 T* (cours est signalé en orange.) Tj
 ET
@@ -1256,7 +1261,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 242.4758267716534874 Td
+31.1811023622047259 194.3548818897637602 Td
 (- Remplacements \(sorties et absences\) : la classe va en priorité dans la salle du remplaçant, si elle est libre à cette heure ; sinon dans) Tj
 T* (la salle du cours, ou à défaut dans une autre salle libre. Jamais dans une salle d'étude ni au gymnase.) Tj
 ET
@@ -1264,7 +1269,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 215.5807086614172476 Td
+31.1811023622047259 167.4597637795275205 Td
 (- Pendant une sortie, aucune heure n'est imposée à un enseignant non concerné ou au-delà de ses heures libérées ; les responsables) Tj
 T* (de niveau et les intervenants extérieurs \(postes « X » basket, natation, triathlon\) ne sont jamais sollicités ; un enseignant présent) Tj
 T* (seulement certains jours \(X TECHNO, le mardi\) n'est sollicité que ces jours-là.) Tj
@@ -1273,14 +1278,14 @@ BT
 /F2 12 Tf
 14.1600000000000001 TL
 0.09 0.165 0.271 rg
-31.1811023622047259 171.5529921259842467 Td
+31.1811023622047259 123.4320472440944059 Td
 (Limites) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 155.3955118110236526 Td
+31.1811023622047259 107.2745669291336981 Td
 (- Licence accordée au COLLÈGE AMIRAL : ce logiciel est réservé à l'usage de l'établissement et vérifie la licence à chaque ouverture.) Tj
 T* (Sans connexion à internet, il s'ouvre encore pendant 14 jours après la dernière vérification réussie, jamais après la fin de la licence.) Tj
 ET
@@ -1288,21 +1293,52 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 128.5003937007874129 Td
+31.1811023622047259 80.379448818897572 Td
 (- Les absences, réunions ou sorties qui ne figurent pas dans EDT ne sont pas connues : vérifiez avant de diffuser.) Tj
 ET
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 112.2181889763779736 Td
+31.1811023622047259 64.0972440944881328 Td
 (- Toute proposition reste à valider avec les collègues et la direction, puis à reporter dans le logiciel de vie scolaire.) Tj
 ET
+BT
+/F1 7.5 Tf
+8.8499999999999996 TL
+0.333 0.384 0.478 rg
+31.1811023622047259 15.5905511811023416 Td
+(Mode d'emploi, édité le 19/12/2026) Tj
+ET
+BT
+/F1 7.5 Tf
+8.8499999999999996 TL
+0.333 0.384 0.478 rg
+530.1238976377952667 15.5905511811023416 Td
+(Page 6 / 7) Tj
+ET
+endstream
+endobj
+15 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 16 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 1080
+>>
+stream
+0.5670000000000001 w
+0 G
 BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 95.9359842519684207 Td
+31.1811023622047259 803.0553543307086102 Td
 (- Les modules de lecture des PDF d'EDT \(PDF.js\), de création des PDF \(jsPDF\) et des fichiers Excel \(SheetJS\) sont intégrés au fichier) Tj
 T* (: ils fonctionnent sans connexion. Ce sont des logiciels libres \(licences Apache 2.0 et MIT\).) Tj
 ET
@@ -1310,7 +1346,7 @@ BT
 /F1 9 Tf
 10.6199999999999992 TL
 0.235 0.298 0.4 rg
-31.1811023622047259 69.0408661417321809 Td
+31.1811023622047259 776.1602362204723704 Td
 (- Sécurité : la page n'exécute que ses propres programmes, reconnus à leur empreinte, et ne se connecte qu'au service de licence \(et) Tj
 T* (aux statistiques d'usage, si elles sont activées, sur le même service\). Un texte piégé glissé dans un PDF importé ne pourrait donc ni) Tj
 T* (lancer de programme ni envoyer de données ailleurs.) Tj
@@ -1327,17 +1363,17 @@ BT
 8.8499999999999996 TL
 0.333 0.384 0.478 rg
 530.1238976377952667 15.5905511811023416 Td
-(Page 6 / 6) Tj
+(Page 7 / 7) Tj
 ET
 endstream
 endobj
 1 0 obj
 <</Type /Pages
-/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R ]
-/Count 6
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R ]
+/Count 7
 >>
 endobj
-15 0 obj
+17 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica
@@ -1347,7 +1383,7 @@ endobj
 /LastChar 255
 >>
 endobj
-16 0 obj
+18 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica-Bold
@@ -1357,7 +1393,7 @@ endobj
 /LastChar 255
 >>
 endobj
-17 0 obj
+19 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica-Oblique
@@ -1367,7 +1403,7 @@ endobj
 /LastChar 255
 >>
 endobj
-18 0 obj
+20 0 obj
 <<
 /Type /Font
 /BaseFont /Helvetica-BoldOblique
@@ -1377,7 +1413,7 @@ endobj
 /LastChar 255
 >>
 endobj
-19 0 obj
+21 0 obj
 <<
 /Type /Font
 /BaseFont /Courier
@@ -1387,7 +1423,7 @@ endobj
 /LastChar 255
 >>
 endobj
-20 0 obj
+22 0 obj
 <<
 /Type /Font
 /BaseFont /Courier-Bold
@@ -1397,7 +1433,7 @@ endobj
 /LastChar 255
 >>
 endobj
-21 0 obj
+23 0 obj
 <<
 /Type /Font
 /BaseFont /Courier-Oblique
@@ -1407,7 +1443,7 @@ endobj
 /LastChar 255
 >>
 endobj
-22 0 obj
+24 0 obj
 <<
 /Type /Font
 /BaseFont /Courier-BoldOblique
@@ -1417,7 +1453,7 @@ endobj
 /LastChar 255
 >>
 endobj
-23 0 obj
+25 0 obj
 <<
 /Type /Font
 /BaseFont /Times-Roman
@@ -1427,7 +1463,7 @@ endobj
 /LastChar 255
 >>
 endobj
-24 0 obj
+26 0 obj
 <<
 /Type /Font
 /BaseFont /Times-Bold
@@ -1437,7 +1473,7 @@ endobj
 /LastChar 255
 >>
 endobj
-25 0 obj
+27 0 obj
 <<
 /Type /Font
 /BaseFont /Times-Italic
@@ -1447,7 +1483,7 @@ endobj
 /LastChar 255
 >>
 endobj
-26 0 obj
+28 0 obj
 <<
 /Type /Font
 /BaseFont /Times-BoldItalic
@@ -1457,7 +1493,7 @@ endobj
 /LastChar 255
 >>
 endobj
-27 0 obj
+29 0 obj
 <<
 /Type /Font
 /BaseFont /ZapfDingbats
@@ -1466,7 +1502,7 @@ endobj
 /LastChar 255
 >>
 endobj
-28 0 obj
+30 0 obj
 <<
 /Type /Font
 /BaseFont /Symbol
@@ -1479,32 +1515,32 @@ endobj
 <<
 /ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
 /Font <<
-/F1 15 0 R
-/F2 16 0 R
-/F3 17 0 R
-/F4 18 0 R
-/F5 19 0 R
-/F6 20 0 R
-/F7 21 0 R
-/F8 22 0 R
-/F9 23 0 R
-/F10 24 0 R
-/F11 25 0 R
-/F12 26 0 R
-/F13 27 0 R
-/F14 28 0 R
+/F1 17 0 R
+/F2 18 0 R
+/F3 19 0 R
+/F4 20 0 R
+/F5 21 0 R
+/F6 22 0 R
+/F7 23 0 R
+/F8 24 0 R
+/F9 25 0 R
+/F10 26 0 R
+/F11 27 0 R
+/F12 28 0 R
+/F13 29 0 R
+/F14 30 0 R
 >>
 /XObject <<
 >>
 >>
 endobj
-29 0 obj
+31 0 obj
 <<
 /Producer (jsPDF 4.2.1)
-/CreationDate (D:20261219090139-00'00')
+/CreationDate (D:20261219110724-00'00')
 >>
 endobj
-30 0 obj
+32 0 obj
 <<
 /Type /Catalog
 /Pages 1 0 R
@@ -1513,45 +1549,47 @@ endobj
 >>
 endobj
 xref
-0 31
+0 33
 0000000000 65535 f 
-0000057585 00000 n 
-0000059439 00000 n 
+0000058549 00000 n 
+0000060410 00000 n 
 0000000015 00000 n 
 0000000152 00000 n 
-0000009056 00000 n 
-0000009193 00000 n 
-0000019116 00000 n 
-0000019253 00000 n 
-0000028371 00000 n 
-0000028509 00000 n 
-0000038213 00000 n 
-0000038352 00000 n 
-0000047552 00000 n 
-0000047691 00000 n 
-0000057674 00000 n 
-0000057800 00000 n 
-0000057931 00000 n 
-0000058065 00000 n 
-0000058203 00000 n 
-0000058327 00000 n 
-0000058456 00000 n 
-0000058588 00000 n 
-0000058724 00000 n 
-0000058852 00000 n 
-0000058979 00000 n 
-0000059108 00000 n 
-0000059241 00000 n 
-0000059343 00000 n 
-0000059692 00000 n 
-0000059778 00000 n 
+0000009126 00000 n 
+0000009263 00000 n 
+0000019186 00000 n 
+0000019323 00000 n 
+0000028441 00000 n 
+0000028579 00000 n 
+0000038283 00000 n 
+0000038422 00000 n 
+0000047502 00000 n 
+0000047641 00000 n 
+0000057277 00000 n 
+0000057416 00000 n 
+0000058645 00000 n 
+0000058771 00000 n 
+0000058902 00000 n 
+0000059036 00000 n 
+0000059174 00000 n 
+0000059298 00000 n 
+0000059427 00000 n 
+0000059559 00000 n 
+0000059695 00000 n 
+0000059823 00000 n 
+0000059950 00000 n 
+0000060079 00000 n 
+0000060212 00000 n 
+0000060314 00000 n 
+0000060663 00000 n 
+0000060749 00000 n 
 trailer
 <<
-/Size 31
-/Root 30 0 R
-/Info 29 0 R
-/ID [ <1F9BD19D95D72E5CBC8E0ABF1BD765A7> <1F9BD19D95D72E5CBC8E0ABF1BD765A7> ]
+/Size 33
+/Root 32 0 R
+/Info 31 0 R
+/ID [ <822C4AE19B03E929BD6FAF1558717B18> <822C4AE19B03E929BD6FAF1558717B18> ]
 >>
 startxref
-59882
+60853
 %%EOF
