@@ -618,7 +618,7 @@ endobj
 endobj
 10 0 obj
 <<
-/Length 9267
+/Length 9338
 >>
 stream
 0.5670000000000001 w
@@ -699,7 +699,7 @@ BT
 T* (Sans le code, elles sont illisibles, même sur l'appareil ; il n'existe aucun moyen de le retrouver. Le bouton « Verrouiller » et le) Tj
 T* (verrouillage automatique protègent un poste partagé. Une sauvegarde chiffrée se restaure avec le code et, sur un autre appareil, la) Tj
 T* (phrase de récupération. Notez cette phrase sur papier \(Données, Sauvegarde, « Afficher la phrase »\) : sans elle, une sauvegarde ne) Tj
-T* (s'ouvre pas sur un autre ordinateur.) Tj
+T* (s'ouvre pas sur un autre ordinateur. Elle peut être différente de celle de Plan de classe : notez les deux.) Tj
 ET
 BT
 /F1 9 Tf
@@ -1784,7 +1784,7 @@ endobj
 33 0 obj
 <<
 /Producer (jsPDF 4.2.1)
-/CreationDate (D:20261231133006+01'00')
+/CreationDate (D:20261231160223+01'00')
 >>
 endobj
 34 0 obj
@@ -1798,8 +1798,8 @@ endobj
 xref
 0 35
 0000000000 65535 f 
-0000071651 00000 n 
-0000073519 00000 n 
+0000071722 00000 n 
+0000073590 00000 n 
 0000000015 00000 n 
 0000000152 00000 n 
 0000008686 00000 n 
@@ -1808,37 +1808,37 @@ xref
 0000018669 00000 n 
 0000028446 00000 n 
 0000028584 00000 n 
-0000037904 00000 n 
-0000038043 00000 n 
-0000047636 00000 n 
-0000047775 00000 n 
-0000056741 00000 n 
-0000056880 00000 n 
-0000066611 00000 n 
-0000066750 00000 n 
-0000071754 00000 n 
-0000071880 00000 n 
-0000072011 00000 n 
-0000072145 00000 n 
-0000072283 00000 n 
-0000072407 00000 n 
-0000072536 00000 n 
-0000072668 00000 n 
-0000072804 00000 n 
-0000072932 00000 n 
-0000073059 00000 n 
-0000073188 00000 n 
-0000073321 00000 n 
-0000073423 00000 n 
-0000073772 00000 n 
-0000073858 00000 n 
+0000037975 00000 n 
+0000038114 00000 n 
+0000047707 00000 n 
+0000047846 00000 n 
+0000056812 00000 n 
+0000056951 00000 n 
+0000066682 00000 n 
+0000066821 00000 n 
+0000071825 00000 n 
+0000071951 00000 n 
+0000072082 00000 n 
+0000072216 00000 n 
+0000072354 00000 n 
+0000072478 00000 n 
+0000072607 00000 n 
+0000072739 00000 n 
+0000072875 00000 n 
+0000073003 00000 n 
+0000073130 00000 n 
+0000073259 00000 n 
+0000073392 00000 n 
+0000073494 00000 n 
+0000073843 00000 n 
+0000073929 00000 n 
 trailer
 <<
 /Size 35
 /Root 34 0 R
 /Info 33 0 R
-/ID [ <466FFB5D8F4BEF1E3174FC442E2B7EF8> <466FFB5D8F4BEF1E3174FC442E2B7EF8> ]
+/ID [ <53EAABA497E9B67749B8E21494BAF490> <53EAABA497E9B67749B8E21494BAF490> ]
 >>
 startxref
-73962
+74033
 %%EOF
