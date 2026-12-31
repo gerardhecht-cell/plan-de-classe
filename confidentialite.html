@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plan de classe — Règles de confidentialité</title>
+<title>Plan de classe - Règles de confidentialité</title>
 <style>
   :root { color-scheme: light; }
   body { margin:0; background:#f6f7f9; color:#1c1f24;
@@ -24,10 +24,10 @@
 <main>
 
 <h1>Règles de confidentialité</h1>
-<p class="maj">Application « Plan de classe » — dernière mise à jour : 3 septembre 2026</p>
+<p class="maj">Application « Plan de classe » - dernière mise à jour : 31 décembre 2026</p>
 
-<p>« Plan de classe » est un outil personnel d'aide à la gestion de classe, développé et utilisé
-par un enseignant pour son propre usage professionnel. La présente page décrit les données
+<p>« Plan de classe » est un outil d'aide à la gestion de classe, développé par un enseignant pour son
+usage professionnel et utilisé aussi par des collègues. La présente page décrit les données
 traitées par l'application et la manière dont elles sont conservées.</p>
 
 <h2>1. Responsable du traitement</h2>
@@ -47,22 +47,35 @@ pédagogique de la classe :</p>
 </ul>
 
 <h2>3. Où sont stockées les données</h2>
-<p>L'application est une page web autonome qui s'exécute entièrement dans le navigateur de
-l'utilisateur. Elle ne comporte aucun serveur, aucune base de données distante et aucun
-service d'analyse ou de publicité.</p>
+<p>L'application est une page web qui s'exécute entièrement dans le navigateur de l'utilisateur.
+Les données des élèves ne sont envoyées à aucun serveur de l'application. Il n'y a ni service
+d'analyse, ni publicité.</p>
 <ul>
-  <li><strong>Sur l'appareil</strong> : les données sont enregistrées dans le stockage local
-      du navigateur (<em>localStorage</em>) et ne quittent pas l'appareil.</li>
+  <li><strong>Sur l'appareil</strong> : les données sont enregistrées dans la mémoire du navigateur.
+      L'utilisateur peut les protéger par un code d'accès, demandé à chaque ouverture : elles sont
+      alors chiffrées sur l'appareil. <strong>Sans code, elles y sont lisibles</strong> par une personne
+      qui utilise la même session de l'ordinateur. Le code est donc conseillé dès que l'ordinateur
+      est partagé.</li>
   <li><strong>Sur Google&nbsp;Drive</strong>, si et seulement si l'utilisateur active la
       sauvegarde : un fichier de sauvegarde est déposé dans le Google&nbsp;Drive
       <em>de l'utilisateur lui-même</em>, sur son propre compte.</li>
 </ul>
 
 <div class="encadre">
-  <p style="margin:0"><strong>Aucune donnée n'est transmise au développeur ni à un tiers.</strong>
-  Il n'existe aucun serveur intermédiaire : les données circulent uniquement entre le navigateur
-  de l'utilisateur et son propre espace Google&nbsp;Drive.</p>
+  <p style="margin:0"><strong>Aucune donnée d'élève n'est transmise au développeur.</strong>
+  Ces données circulent uniquement entre le navigateur de l'utilisateur et son propre espace
+  Google&nbsp;Drive, où elles arrivent chiffrées.</p>
 </div>
+
+<p>L'application contacte quatre services. Comme tout site, chacun voit l'adresse internet de l'appareil :</p>
+<ul>
+  <li><strong>GitHub Pages</strong>, qui héberge la page ;</li>
+  <li><strong>le serveur de licence</strong> de l'application (hébergé par Cloudflare), à l'ouverture puis de temps en temps :
+      il reçoit seulement le nom du programme, et répond si la licence est valable ;</li>
+  <li><strong>Google</strong>, pour la connexion et, si l'utilisateur l'active, la sauvegarde ;</li>
+  <li><strong>le site des données ouvertes du ministère de l'Éducation nationale</strong>, pour les dates de vacances :
+      il reçoit seulement la zone et l'année scolaire.</li>
+</ul>
 
 <h2>4. Accès à Google Drive</h2>
 <p>L'application demande l'autorisation Google
@@ -70,18 +83,25 @@ service d'analyse ou de publicité.</p>
 la plus restreinte possible : elle donne accès <strong>exclusivement aux fichiers créés par
 l'application elle-même</strong>. L'application ne peut ni lire, ni lister, ni modifier, ni
 supprimer les autres fichiers du Drive de l'utilisateur.</p>
-<p>Le jeton d'accès délivré par Google reste en mémoire dans le navigateur pendant la session
-et n'est jamais enregistré ailleurs.</p>
+<p>L'accès délivré par Google dure une heure. Il reste dans l'onglet du navigateur et disparaît à sa fermeture.</p>
 
-<h2>5. Chiffrement des sauvegardes</h2>
-<p>Les fichiers de sauvegarde exportés sont chiffrés côté navigateur (AES-GCM) au moyen d'une
-clé propre à l'utilisateur. Un fichier de sauvegarde récupéré isolément ne peut pas être lu
-sans cette clé ou sa phrase de récupération.</p>
+<h2>5. Chiffrement</h2>
+<p>Les sauvegardes, sur Google&nbsp;Drive ou dans un fichier, sont toujours chiffrées côté navigateur (AES-GCM) au moyen d'une
+clé propre à l'utilisateur. Une sauvegarde récupérée isolément ne peut pas être lue sans sa phrase
+de récupération.</p>
+<p>Sur l'appareil, les données sont chiffrées si l'utilisateur a choisi un code d'accès. Personne ne peut
+retrouver ce code à sa place.</p>
 
 <h2>6. Durée de conservation</h2>
-<p>Les données sont conservées le temps de l'année scolaire concernée. L'utilisateur peut à
-tout moment supprimer une classe, un élève ou l'intégralité des données depuis l'application,
-et supprimer les fichiers de sauvegarde depuis son Google&nbsp;Drive.</p>
+<p>L'utilisateur choisit combien de temps il garde les données ; il lui est conseillé de ne pas les garder au-delà de
+l'année scolaire concernée. Il peut à tout moment :</p>
+<ul>
+  <li>supprimer un élève, une classe ou une remarque. Les copies de sécurité de l'appareil (les vingt dernières) et
+      les sauvegardes datées de Google&nbsp;Drive (les dix dernières) les contiennent encore jusqu'à leur remplacement ;</li>
+  <li>effacer toutes ses données de l'appareil, copies comprises : « Classe », « Sauvegarde », « Effacer mes données de cet
+      ordinateur » ;</li>
+  <li>supprimer les fichiers de sauvegarde depuis son Google&nbsp;Drive.</li>
+</ul>
 
 <h2>7. Droits des personnes</h2>
 <p>Les élèves et leurs représentants légaux disposent des droits d'accès, de rectification,
@@ -90,9 +110,9 @@ auprès de l'établissement scolaire, et auprès de l'utilisateur de l'applicati
 indiquée au point&nbsp;1.</p>
 
 <h2>8. Sécurité</h2>
-<p>L'application est distribuée en HTTPS. L'utilisateur est invité à protéger l'accès à sa
-session de navigateur et à son compte Google, qui constituent la première barrière de
-protection des données.</p>
+<p>L'application est distribuée en HTTPS. La page refuse les scripts étrangers et ne peut communiquer qu'avec les
+services cités au point&nbsp;3. L'utilisateur est invité à protéger l'accès à son ordinateur et à son compte Google, et à
+choisir un code d'accès sur un ordinateur partagé.</p>
 
 <h2>9. Modifications</h2>
 <p>Toute modification de ces règles sera publiée sur cette page, avec mise à jour de la date
